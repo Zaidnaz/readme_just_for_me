@@ -1,8 +1,8 @@
-## First ever custom readme
+# First ever custom readme
 
 building and understanding readme without ai 
 
-# Understanding
+## Understanding
 
 helps me understand the flow and goal of the readme and customise and add and update no code to see here 
 
